@@ -1,4 +1,4 @@
-version	303ui 1.3.10 - 2026-12-17
+version	303ui 1.3.11 - 2026-12-17
 pack	https://cdn.modrinth.com/data/Jkb29YJU/versions/3H4vNHWe/COBBLEVERSE%201.8.1.mrpack	0f0a5083ed9161aa04be6efb329b8e375c6315ecc17b8197bb922eeff28caaf1638b4cae7066a7aa4904612b98b2b2bb372a7164b41f7dc97ba7616ef4b1e295
 keep	mods/cobblemon-battle-positions-1.1.3.jar
 f	mods/brb-1.10.0-rc5+1.21.jar	5831fc725b9834cef7b445913a701310536b17ab	1213168	0	https://cdn.modrinth.com/data/vWIaVOTE/versions/rj0f0Vtq/brb-1.10.0-rc5%2B1.21.jar
@@ -65,7 +65,6 @@ f	mods/cobblemon-battle-extras-fabric-1.13.47.jar	00fc76292c333eef66abf0ab5cb359
 f	mods/CobbleverseBadges-1.3.jar	8e213de6013b6a58485ba8ddfcff5c91b3beb41d	137015	0	https://cdn.modrinth.com/data/PHT3Zj0r/versions/3aQ0cMqp/CobbleverseBadges-1.3.jar
 f	mods/paginatedadvancements-2.5.1.jar	23a4570fb52d62135d705156079e52ddfe980b94	71859	0	https://cdn.modrinth.com/data/pJogNFap/versions/fQnpir9a/paginatedadvancements-2.5.1.jar
 f	mods/ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar	ea53b83821e3a584159d0bca490e2460e27c616d	80827	0	https://cdn.modrinth.com/data/YsFycamt/versions/MIxxajqC/ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar
-f	mods/cobblemonraiddens-fabric-0.13.5+1.21.1.jar	4db20121c15959f48cb2617002569fbe9b472a02	2780291	0	https://cdn.modrinth.com/data/GebWh45l/versions/q12LeWnP/cobblemonraiddens-fabric-0.13.5%2B1.21.1.jar
 f	resourcepacks/z DO NOT ENABLE z [Terralith - Credits Only].zip	fc1349e387e480bec84c6813d1d75e85c3a5ac4f	3112105	0	https://cdn.modrinth.com/data/8oi3bsk5/versions/urbokcOc/Terralith_1.21_v2.5.8.zip
 f	resourcepacks/z DO NOT ENABLE z [ATM x MSD - Credits Only].zip	a7d2d4a3a40d8c183eed53cc5bb4f279a9a85385	7744796	0	https://cdn.modrinth.com/data/odZZdRCE/versions/wv45Td2y/ATM%20x%20MSD%20%5Bv5.0%5D.zip
 f	mods/MoreCobblemonTweaks-fabric-1.3.6.jar	dcb3cd18977975e3f5a81ef0bf049278233bf88e	138044	0	https://cdn.modrinth.com/data/5KWlJ2HC/versions/g4m18yE2/MoreCobblemonTweaks-fabric-1.3.6.jar
@@ -168,8 +167,10 @@ f	resourcepacks/JigglyRadio.zip	a2afd8ba31b89d46feb30919808155783821119a	1242406
 f	mods/CobblemonWikiGui-fabric-2.7.1+1.21.1.jar	3ca0064198761ac38cc9d0fa062e561c1d4f1b2e	7787159	0	https://cdn.modrinth.com/data/1KP4CLlU/versions/cxAWUdH8/CobblemonWikiGui-fabric-2.7.1%2B1.21.1.jar
 f	mods/DexRewards-3.2.0-1.8.0.jar	06fb4500a127d71bae5c6eb38c8fe8d2d4bb28d6	1074581	0	https://cdn.modrinth.com/data/D2HLNWaE/versions/lAY4vnX1/DexRewards-3.2.0-1.8.0.jar
 f	mods/Jade-1.21.1-Fabric-15.10.6.jar	bed67c605cbc991f474b270581cfa04ed48228df	740746	0	https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar
+f	mods/asymmetricbattles-fabric-1.5.6+1.21.1.jar	bc7dde66d2dafffe94c374381dd79d3eae82f753	1415526	0	https://cdn.modrinth.com/data/sI88vVWl/versions/vOMETpIt/asymmetricbattles-fabric-1.5.6%2B1.21.1.jar
+f	mods/cobblemonraiddens-fabric-0.14.7+1.21.1.jar	202256563840435d594701e205acc48fae3c6144	3125635	0	https://cdn.modrinth.com/data/GebWh45l/versions/oXoTfJXD/cobblemonraiddens-fabric-0.14.7%2B1.21.1.jar
 f	config/303modpack-server.txt	a8410253af0944694fddbcc58e857633fc96a87e	13	0	https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/config/303modpack-server.txt
 f	config/xaero/minimap/profiles/entity_radar_categories/cobbleverse.cfg.json	1e7962cc3d771c37e04b6bdfae37403b915175a3	5641	0	https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/config/xaero/minimap/profiles/entity_radar_categories/cobbleverse.cfg.json
 f	mods/303modpack-1.1.0+1.21.1.jar	1f862420a5c95c6f658e4a210fb8538714144ea9	24409	0	https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/mods/303modpack-1.1.0+1.21.1.jar
-f	mods/303ui-1.3.10+1.21.1.jar	ff64f6d60ec6d335240458131f63b77dc8b68f8a	5231824	0	https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/mods/303ui-1.3.10+1.21.1.jar
+f	mods/303ui-1.3.11+1.21.1.jar	75ef5329dca802113558dcf324902ee31b1e3e3e	5231824	0	https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/mods/303ui-1.3.11+1.21.1.jar
 f	servers.dat	72de884939fab454799dd3d1990f7c794a901850	59	1	https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/servers.dat

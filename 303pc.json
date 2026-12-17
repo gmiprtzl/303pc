@@ -1,5 +1,5 @@
 {
- "version": "303ui 1.3.10 - 2026-12-17",
+ "version": "303ui 1.3.11 - 2026-12-17",
  "pack": {
   "url": "https://cdn.modrinth.com/data/Jkb29YJU/versions/3H4vNHWe/COBBLEVERSE%201.8.1.mrpack",
   "sha512": "0f0a5083ed9161aa04be6efb329b8e375c6315ecc17b8197bb922eeff28caaf1638b4cae7066a7aa4904612b98b2b2bb372a7164b41f7dc97ba7616ef4b1e295"
@@ -388,12 +388,6 @@
    "url": "https://cdn.modrinth.com/data/YsFycamt/versions/MIxxajqC/ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar",
    "sha1": "ea53b83821e3a584159d0bca490e2460e27c616d",
    "size": 80827
-  },
-  {
-   "path": "mods/cobblemonraiddens-fabric-0.13.5+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/GebWh45l/versions/q12LeWnP/cobblemonraiddens-fabric-0.13.5%2B1.21.1.jar",
-   "sha1": "4db20121c15959f48cb2617002569fbe9b472a02",
-   "size": 2780291
   },
   {
    "path": "resourcepacks/z DO NOT ENABLE z [Terralith - Credits Only].zip",
@@ -1008,6 +1002,18 @@
    "size": 740746
   },
   {
+   "path": "mods/asymmetricbattles-fabric-1.5.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/sI88vVWl/versions/vOMETpIt/asymmetricbattles-fabric-1.5.6%2B1.21.1.jar",
+   "sha1": "bc7dde66d2dafffe94c374381dd79d3eae82f753",
+   "size": 1415526
+  },
+  {
+   "path": "mods/cobblemonraiddens-fabric-0.14.7+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/GebWh45l/versions/oXoTfJXD/cobblemonraiddens-fabric-0.14.7%2B1.21.1.jar",
+   "sha1": "202256563840435d594701e205acc48fae3c6144",
+   "size": 3125635
+  },
+  {
    "path": "config/303modpack-server.txt",
    "url": "https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/config/303modpack-server.txt",
    "sha1": "a8410253af0944694fddbcc58e857633fc96a87e",
@@ -1026,9 +1032,9 @@
    "size": 24409
   },
   {
-   "path": "mods/303ui-1.3.10+1.21.1.jar",
-   "url": "https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/mods/303ui-1.3.10+1.21.1.jar",
-   "sha1": "ff64f6d60ec6d335240458131f63b77dc8b68f8a",
+   "path": "mods/303ui-1.3.11+1.21.1.jar",
+   "url": "https://raw.githubusercontent.com/gmiprtzl/303pc/main/files/mods/303ui-1.3.11+1.21.1.jar",
+   "sha1": "75ef5329dca802113558dcf324902ee31b1e3e3e",
    "size": 5231824
   },
   {
